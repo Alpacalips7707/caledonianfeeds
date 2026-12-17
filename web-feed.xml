@@ -5,7 +5,7 @@
     <link>https://www.caledonianrecord.com/</link>
     <description>Web-only content published from the Caledonian-Record editorial workflow.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:45:00 GMT</lastBuildDate>
     <generator>Caledonian-Record / ChatGPT</generator>
     <atom:link href="https://caledonianfeeds.vercel.app/web-feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -24,6 +24,9 @@
       <category>oil-change</category>
       <category>state-inspection</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90022.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="70015" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
       <media:content url="https://caledonianfeeds.vercel.app/artwork/90022.jpg" type="image/jpeg" medium="image" width="501" height="2400" fileSize="454841">
         <media:title type="plain">Quality Mitsubishi original service specials advertisement</media:title>
         <media:description type="plain">Original print advertisement</media:description>
@@ -60,6 +63,12 @@
       <category>christmas</category>
       <category>home-decor</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90061.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="114428" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90061.jpg" type="image/jpeg" medium="image" fileSize="1024044">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>From Christmas ornaments and collectibles to home décor and accessories, A Party Store and Everything But the Cook in downtown Woodsville offer a wide selection of holiday shopping ideas.</p>
 <p>Shoppers can browse Lang calendars, cards and puzzles, Yankee Candles, purses, wallets, jewelry and items for home entertaining.</p>
 <p>Collectors will find Department 56, Byers' Carolers, Snowbabies and Jim Shore merchandise, while holiday decorators can explore thousands of ornaments and Christmas items.</p>
@@ -88,6 +97,9 @@
       <category>holiday-shopping</category>
       <category>downtown</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90008.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="119743" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
       <media:content url="https://caledonianfeeds.vercel.app/artwork/90008.jpg" type="image/jpeg" medium="image" width="2400" height="442" fileSize="471131">
         <media:title type="plain">Boxcar &amp; Caboose original advertisement</media:title>
         <media:description type="plain">Original print advertisement</media:description>
@@ -116,6 +128,12 @@
       <category>antiques</category>
       <category>business-opportunities</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90106.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="150062" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90106.jpg" type="image/jpeg" medium="image" fileSize="902152">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Entrepreneurs and real estate buyers have an opportunity to explore a versatile Lyndon property listed for $650,000 through Begin Realty Associates.</p>
 <p>Once home to a local doctor's office, the property now features a fully stocked antiques and emporium business, along with two existing residential units.</p>
 <p>Prospective buyers could explore continuing the existing business or converting additional interior space into apartments, subject to applicable approvals.</p>
@@ -141,6 +159,12 @@
       <category>worship</category>
       <category>community-events</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90004.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="128764" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90004.jpg" type="image/jpeg" medium="image" fileSize="719153">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Saint Andrew's Episcopal Church in St. Johnsbury invites the community to celebrate the Christmas season with two special worship services.</p>
 <p>A Christmas Eve Candlelight Eucharist will take place Thursday, Dec. 24, at 8 p.m., followed by a Service of Lessons and Carols on Sunday, Dec. 27, at 10 a.m.</p>
 <p>The church, served by the Rev. Ann Hockridge, holds regular Sunday services at 10 a.m.</p>
@@ -165,6 +189,12 @@
       <category>skilled-trades</category>
       <category>careers</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90133.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="99931" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90133.jpg" type="image/jpeg" medium="image" fileSize="705390">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Grafton County is hiring a full-time skilled maintenance assistant to help maintain and repair buildings, grounds and equipment at its county complex in North Haverhill.</p>
 <p>The position pays $23.16 to $31.56 per hour, with a $2,000 signing bonus paid in two installments. Evening and weekend shift differentials provide an additional $2.75 per hour.</p>
 <p>The regular schedule is 7 a.m. to 3 p.m. Monday through Friday, including every seventh weekend.</p>
@@ -194,6 +224,12 @@
       <category>christmas</category>
       <category>community-events</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90147.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="100160" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90147.jpg" type="image/jpeg" medium="image" fileSize="311495">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>The Universalist Unitarian Congregation of St. Johnsbury invites the community to a Sunday morning service titled “The Invention of Christmas” on Dec. 20 at 10:30 a.m.</p>
 <p>The service will feature the Rev. Dr. Sarah Lammert and take place at 47 Cherry St. in St. Johnsbury.</p>
 <p>The congregation welcomes everyone and emphasizes spiritual growth, diversity and the development of a loving and just community.</p>
@@ -219,6 +255,9 @@
       <category>home-services</category>
       <category>winter-safety</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90126.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="176403" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
       <media:content url="https://caledonianfeeds.vercel.app/artwork/90126.jpg" type="image/jpeg" medium="image" width="2400" height="1340" fileSize="956938">
         <media:title type="plain">Fred&apos;s Energy original advertisement</media:title>
         <media:description type="plain">Original print advertisement</media:description>
@@ -248,6 +287,12 @@
       <category>real-estate</category>
       <category>home-buying</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90146.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="120673" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90146.jpg" type="image/jpeg" medium="image" fileSize="1095539">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>A St. Johnsbury home on approximately 15.33 acres is being offered with a significant year-end buyer incentive through Keller Williams Vermont.</p>
 <p>Listed at $579,000, the property at 98 Country View Lane qualifies for up to $40,000 in savings if both parties sign a purchase and sale agreement by Dec. 31, 2026.</p>
 <p>The savings may be applied through a seller credit toward eligible closing costs, prepaid expenses or a lender-approved mortgage rate buydown, combined with a purchase price reduction if necessary.</p>
@@ -275,6 +320,12 @@
       <category>christmas</category>
       <category>entertainment</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90130.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="134232" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90130.jpg" type="image/jpeg" medium="image" fileSize="762479">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Movie lovers can enjoy a holiday gift that lasts well beyond Christmas with the Star Theatre's movie discount books.</p><p>The downtown St. Johnsbury cinema is offering books of 10 movie tickets for $59, good for any movie at any time. Gift certificates are also available in any amount starting at $1.</p><p>The theater's advertised lineup through Monday, Dec. 21, includes “Avengers: Doomsday” (PG-13), “Dune: Part Three” (PG-13), “Focker-in-Law” (PG-13) and “Violent Night 2” (R). “The Angry Birds Movie 3” (PG) is scheduled to begin Tuesday, Dec. 22.</p><p>The Star Theatre offers daily bargain matinees and Bargain Day on Tuesdays.</p><p>Located on Eastern Avenue, the theater can be reached at 802-748-9511. Visit <a href="https://star4cinemas.com/">star4cinemas.com</a> for showtimes.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>Movie lovers can enjoy a holiday gift that lasts well beyond Christmas with the Star Theatre's movie discount books.</p><p>The downtown St. Johnsbury cinema is offering books of 10 movie tickets for $59, good for any movie at any time. Gift certificates are also available in any amount starting at $1.</p><p>The theater's advertised lineup through Monday, Dec. 21, includes “Avengers: Doomsday” (PG-13), “Dune: Part Three” (PG-13), “Focker-in-Law” (PG-13) and “Violent Night 2” (R). “The Angry Birds Movie 3” (PG) is scheduled to begin Tuesday, Dec. 22.</p><p>The Star Theatre offers daily bargain matinees and Bargain Day on Tuesdays.</p><p>Located on Eastern Avenue, the theater can be reached at 802-748-9511. Visit <a href="https://star4cinemas.com/">star4cinemas.com</a> for showtimes.</p>]]></content:encoded>
     </item>
@@ -294,6 +345,12 @@
       <category>music</category>
       <category>holiday-events</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90080.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="101563" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90080.jpg" type="image/jpeg" medium="image" fileSize="761362">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Celebrate the sounds of the holiday season as White Mountain Voices presents three performances of “Voices of Christmas” in the North Country this weekend.</p><p>Under the direction of artistic director Victoria Cole, the performances will feature pianist Joseph Hansalik, members of Plymouth Strings and guest baritone Ryan Carpenter.</p><p>Concerts are scheduled for:</p><ul><li>Friday, Dec. 18, at 7 p.m. at the Medallion Opera House in Gorham.</li><li>Saturday, Dec. 19, at 3 p.m. at First Congregational Church in Littleton.</li><li>Sunday, Dec. 20, at 3 p.m. at First Congregational Church in Littleton.</li></ul><p>The suggested donation is $20, and admission is free for those under 18.</p><p>Learn more at <a href="https://www.whitemountainvoices.com/">whitemountainvoices.com</a>.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>Celebrate the sounds of the holiday season as White Mountain Voices presents three performances of “Voices of Christmas” in the North Country this weekend.</p><p>Under the direction of artistic director Victoria Cole, the performances will feature pianist Joseph Hansalik, members of Plymouth Strings and guest baritone Ryan Carpenter.</p><p>Concerts are scheduled for:</p><ul><li>Friday, Dec. 18, at 7 p.m. at the Medallion Opera House in Gorham.</li><li>Saturday, Dec. 19, at 3 p.m. at First Congregational Church in Littleton.</li><li>Sunday, Dec. 20, at 3 p.m. at First Congregational Church in Littleton.</li></ul><p>The suggested donation is $20, and admission is free for those under 18.</p><p>Learn more at <a href="https://www.whitemountainvoices.com/">whitemountainvoices.com</a>.</p>]]></content:encoded>
     </item>
@@ -315,6 +372,12 @@
       <category>troy</category>
       <category>barton</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/89925.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="89861" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/89925.jpg" type="image/jpeg" medium="image" fileSize="507295">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Century 21 Farm &amp; Forest is showcasing properties across the Northeast Kingdom, including a newly renovated Island Pond home with a price reduction to $240,000. The home features modern updates and a spacious double lot in town.</p><p>Other featured listings include:</p><ul><li>West Charleston: A three-bedroom home in need of some improvements on 1.74 acres along the Clyde River, $155,000.</li><li>Morgan: A 501-acre organic dairy farm protected by the Vermont Land Trust, with housing, 270 free stalls and a double-eight milking parlor, $1.2 million.</li><li>Island Pond: A 1.32-acre retreat with an open-concept interior, lake views and nearby recreation, $499,000.</li></ul><p>Land listings are also available in Burke ($239,500), Troy ($194,900), Barton ($59,900) and Morgan ($84,500).</p><p>Explore these properties at <a href="https://farmandforest.com/">FarmAndForest.com</a>, email Info@FarmAndForest.com or contact the East Burke office at 802-626-4222 or Derby at 802-334-1200.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>Century 21 Farm &amp; Forest is showcasing properties across the Northeast Kingdom, including a newly renovated Island Pond home with a price reduction to $240,000. The home features modern updates and a spacious double lot in town.</p><p>Other featured listings include:</p><ul><li>West Charleston: A three-bedroom home in need of some improvements on 1.74 acres along the Clyde River, $155,000.</li><li>Morgan: A 501-acre organic dairy farm protected by the Vermont Land Trust, with housing, 270 free stalls and a double-eight milking parlor, $1.2 million.</li><li>Island Pond: A 1.32-acre retreat with an open-concept interior, lake views and nearby recreation, $499,000.</li></ul><p>Land listings are also available in Burke ($239,500), Troy ($194,900), Barton ($59,900) and Morgan ($84,500).</p><p>Explore these properties at <a href="https://farmandforest.com/">FarmAndForest.com</a>, email Info@FarmAndForest.com or contact the East Burke office at 802-626-4222 or Derby at 802-334-1200.</p>]]></content:encoded>
     </item>
@@ -334,6 +397,12 @@
       <category>ram</category>
       <category>vehicle-sales</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90035.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="144254" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90035.jpg" type="image/jpeg" medium="image" fileSize="1318891">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Crosstown Motors in Littleton is featuring substantial year-end discounts on two new vehicles through Dec. 31.</p><p>A 2025 Jeep Wrangler Sport S (stock #J25213) is advertised at $9,671 off its $54,960 MSRP, while a 2026 Ram 1500 Laramie Crew Cab (stock #DT26135) is advertised at $11,988 off its $66,545 MSRP.</p><p>The dealership's featured inventory also includes a 2024 Nissan Altima 2.5 SR for $19,650, a 2025 Mitsubishi Outlander for $27,900, a 2026 Ford Explorer Active for $40,490 and a 2025 Toyota 4Runner SR5 for $43,500.</p><p>Advertised sale prices include all dealer fees. Tax, title and registration are extra where applicable. MSRP does not necessarily reflect the price paid by consumers.</p><p>Crosstown Motors is located at 650 Meadow St. in Littleton. Browse inventory at <a href="https://www.crosstownmotors.net/">CrosstownMotors.net</a> or call 603-444-7771.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>Crosstown Motors in Littleton is featuring substantial year-end discounts on two new vehicles through Dec. 31.</p><p>A 2025 Jeep Wrangler Sport S (stock #J25213) is advertised at $9,671 off its $54,960 MSRP, while a 2026 Ram 1500 Laramie Crew Cab (stock #DT26135) is advertised at $11,988 off its $66,545 MSRP.</p><p>The dealership's featured inventory also includes a 2024 Nissan Altima 2.5 SR for $19,650, a 2025 Mitsubishi Outlander for $27,900, a 2026 Ford Explorer Active for $40,490 and a 2025 Toyota 4Runner SR5 for $43,500.</p><p>Advertised sale prices include all dealer fees. Tax, title and registration are extra where applicable. MSRP does not necessarily reflect the price paid by consumers.</p><p>Crosstown Motors is located at 650 Meadow St. in Littleton. Browse inventory at <a href="https://www.crosstownmotors.net/">CrosstownMotors.net</a> or call 603-444-7771.</p>]]></content:encoded>
     </item>
@@ -352,6 +421,12 @@
       <category>career-development</category>
       <category>workforce-training</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90102.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="107646" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90102.jpg" type="image/jpeg" medium="image" fileSize="478826">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Enrollment is open for the spring semester at White Mountains Community College, with classes beginning Jan. 19, 2027.</p><p>The college offers associate degrees, certificates, transfer pathways and workforce education, with learning opportunities in Berlin, Littleton and online.</p><p>Areas of study include business, culinary and baking, liberal arts, industry and transportation, health sciences, STEM, and social, educational and behavioral science.</p><p>The college also provides free breakfast and lunch for all WMCC students every day.</p><p>Prospective students interested in advancing their careers, exploring a new profession or continuing their education can learn more and schedule a visit at <a href="https://www.wmcc.edu/">wmcc.edu</a> or by calling 603-752-1113.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>Enrollment is open for the spring semester at White Mountains Community College, with classes beginning Jan. 19, 2027.</p><p>The college offers associate degrees, certificates, transfer pathways and workforce education, with learning opportunities in Berlin, Littleton and online.</p><p>Areas of study include business, culinary and baking, liberal arts, industry and transportation, health sciences, STEM, and social, educational and behavioral science.</p><p>The college also provides free breakfast and lunch for all WMCC students every day.</p><p>Prospective students interested in advancing their careers, exploring a new profession or continuing their education can learn more and schedule a visit at <a href="https://www.wmcc.edu/">wmcc.edu</a> or by calling 603-752-1113.</p>]]></content:encoded>
     </item>
@@ -371,6 +446,12 @@
       <category>christmas</category>
       <category>local-agriculture</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/89931.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="227870" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/89931.jpg" type="image/jpeg" medium="image" fileSize="1144687">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>The Littleton Food Co-op is helping shoppers prepare their holiday tables with a week of specials running Dec. 18–24.</p><p>Featured deals include top round roast for $5.99 per pound, Sugardale ham butt portions for $1.99 per pound, select Cabot cheese bars and shreds for two for $5, five-pound bags of select Sparrow Arc Farm Northeast Kingdom potatoes for $4.99 and eight-inch Table Talk pumpkin pies for $5.99.</p><p>The co-op's meat department also offers holiday roasts, including Angus beef, poultry, ham, pork loin and lamb, along with organic and vegan options.</p><p>Customers can round up their purchases throughout December to support the Littleton Winter Shelter.</p><p>Located at 43 Bethlehem Road, the co-op will close at 6 p.m. Christmas Eve and remain closed Christmas Day.</p><p>Call 603-444-2800 or view additional specials at <a href="https://littletoncoop.com/store-specials/weekly-specials/">littletoncoop.com</a>.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>The Littleton Food Co-op is helping shoppers prepare their holiday tables with a week of specials running Dec. 18–24.</p><p>Featured deals include top round roast for $5.99 per pound, Sugardale ham butt portions for $1.99 per pound, select Cabot cheese bars and shreds for two for $5, five-pound bags of select Sparrow Arc Farm Northeast Kingdom potatoes for $4.99 and eight-inch Table Talk pumpkin pies for $5.99.</p><p>The co-op's meat department also offers holiday roasts, including Angus beef, poultry, ham, pork loin and lamb, along with organic and vegan options.</p><p>Customers can round up their purchases throughout December to support the Littleton Winter Shelter.</p><p>Located at 43 Bethlehem Road, the co-op will close at 6 p.m. Christmas Eve and remain closed Christmas Day.</p><p>Call 603-444-2800 or view additional specials at <a href="https://littletoncoop.com/store-specials/weekly-specials/">littletoncoop.com</a>.</p>]]></content:encoded>
     </item>
@@ -389,6 +470,12 @@
       <category>christmas</category>
       <category>gifts</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/89985.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="92495" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/89985.jpg" type="image/jpeg" medium="image" fileSize="640751">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>From Vermont-made Darn Tough socks and John Deere toys to gifts for four-legged family members, Morrison's Feed Bag in St. Johnsbury is featuring a variety of last-minute Christmas gift ideas.</p><p>Pet toys and beds are on sale, and customers purchasing a bird feeder will receive a complimentary fill. Gift certificates are also available.</p><p>During Christmas week, the store will be open Monday through Wednesday from 8:30 a.m. to 5:30 p.m. and Christmas Eve from 8:30 a.m. to 3 p.m. It will be closed Christmas Day, reopen Saturday from 8:30 a.m. to 3 p.m. and close Sunday.</p><p>Morrison's Feed Bag is located at 1238 Memorial Drive. Visit <a href="https://morrisonsfeeds.com/">morrisonsfeeds.com</a> or call 802-748-0010.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>From Vermont-made Darn Tough socks and John Deere toys to gifts for four-legged family members, Morrison's Feed Bag in St. Johnsbury is featuring a variety of last-minute Christmas gift ideas.</p><p>Pet toys and beds are on sale, and customers purchasing a bird feeder will receive a complimentary fill. Gift certificates are also available.</p><p>During Christmas week, the store will be open Monday through Wednesday from 8:30 a.m. to 5:30 p.m. and Christmas Eve from 8:30 a.m. to 3 p.m. It will be closed Christmas Day, reopen Saturday from 8:30 a.m. to 3 p.m. and close Sunday.</p><p>Morrison's Feed Bag is located at 1238 Memorial Drive. Visit <a href="https://morrisonsfeeds.com/">morrisonsfeeds.com</a> or call 802-748-0010.</p>]]></content:encoded>
     </item>
@@ -406,6 +493,12 @@
       <category>arts</category>
       <category>holiday-shopping</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/featured/90139.jpg" type="image/jpeg" medium="image" width="1200" height="900" fileSize="93827" isDefault="true">
+        <media:title type="plain">Shop Local featured image</media:title>
+      </media:content>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90139.jpg" type="image/jpeg" medium="image" fileSize="900497">
+        <media:title type="plain">Original print advertisement</media:title>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Holiday shoppers have an opportunity to support the local arts community and enter for a chance to win a new 2026 Volkswagen Jetta 1.5T S, with a manufacturer's suggested retail price of $23,995.</p><p>Catamount Arts is offering a special stocking stuffer package of 10 raffle tickets for $300 through Dec. 23. Regular tickets are $50 each or three for $100.</p><p>The drawing will take place Dec. 31, with all proceeds benefiting Catamount Arts.</p><p>Entrants must be 18 or older to win. The winner is responsible for applicable taxes, registration, title, licensing and other associated fees and must claim the prize within 10 days of the drawing.</p><p>For information, visit <a href="https://www.catamountarts.org/">catamountarts.org</a>, call 802-748-2600 or stop by Catamount Arts at 115 Eastern Ave. in St. Johnsbury.</p>]]></description>
       <content:encoded><![CDATA[<p><strong>Advertising Content</strong></p><p>Holiday shoppers have an opportunity to support the local arts community and enter for a chance to win a new 2026 Volkswagen Jetta 1.5T S, with a manufacturer's suggested retail price of $23,995.</p><p>Catamount Arts is offering a special stocking stuffer package of 10 raffle tickets for $300 through Dec. 23. Regular tickets are $50 each or three for $100.</p><p>The drawing will take place Dec. 31, with all proceeds benefiting Catamount Arts.</p><p>Entrants must be 18 or older to win. The winner is responsible for applicable taxes, registration, title, licensing and other associated fees and must claim the prize within 10 days of the drawing.</p><p>For information, visit <a href="https://www.catamountarts.org/">catamountarts.org</a>, call 802-748-2600 or stop by Catamount Arts at 115 Eastern Ave. in St. Johnsbury.</p>]]></content:encoded>
     </item>
