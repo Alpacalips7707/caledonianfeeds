@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Caledonian-Record Web Feed</title>
     <link>https://www.caledonianrecord.com/</link>
     <description>Web-only content published from the Caledonian-Record editorial workflow.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:36:00 GMT</lastBuildDate>
     <generator>Caledonian-Record / ChatGPT</generator>
     <atom:link href="https://caledonianfeeds.vercel.app/web-feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -24,6 +24,10 @@
       <category>oil-change</category>
       <category>state-inspection</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90022.jpg" type="image/jpeg" medium="image" width="501" height="2400" fileSize="454841">
+        <media:title type="plain">Quality Mitsubishi original service specials advertisement</media:title>
+        <media:description type="plain">Original print advertisement</media:description>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Motorists preparing their vehicles for winter can take advantage of several service specials at Quality Mitsubishi in St. Johnsbury through Dec. 31, 2026.</p>
 <p>Advertised offers include:</p>
 <ul><li>$10 off a Vermont state inspection with coupon; repairs extra.</li><li>$29.95 lube, oil and filter service, including a complimentary 27-point inspection and battery check.</li><li>$59.95 synthetic oil change.</li><li>15% off genuine Mitsubishi accessories for Mitsubishi vehicles, with coupon presented when the order is written.</li><li>10% off recommended maintenance, up to $100.</li></ul>
@@ -84,6 +88,10 @@
       <category>holiday-shopping</category>
       <category>downtown</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90008.jpg" type="image/jpeg" medium="image" width="2400" height="442" fileSize="471131">
+        <media:title type="plain">Boxcar &amp; Caboose original advertisement</media:title>
+        <media:description type="plain">Original print advertisement</media:description>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>Holiday shoppers looking to find something for several people on their Christmas lists can explore the selection at Boxcar &amp; Caboose Bookshop and Café in downtown St. Johnsbury.</p>
 <p>The Railroad Street business offers books, toys, gifts, candy, coffee and more, making it a convenient stop for holiday shopping. Customers can browse for gifts while enjoying a coffee or picking up something sweet for a Christmas stocking.</p>
 <p>Boxcar &amp; Caboose is located at 394 Railroad St. and is open Monday through Saturday from 9 a.m. to 5 p.m. and Sunday from 10 a.m. to 3 p.m.</p>
@@ -211,6 +219,10 @@
       <category>home-services</category>
       <category>winter-safety</category>
       <category>web-only</category>
+      <media:content url="https://caledonianfeeds.vercel.app/artwork/90126.jpg" type="image/jpeg" medium="image" width="2400" height="1340" fileSize="956938">
+        <media:title type="plain">Fred&apos;s Energy original advertisement</media:title>
+        <media:description type="plain">Original print advertisement</media:description>
+      </media:content>
       <description><![CDATA[<p><strong>Advertising Content</strong></p><p>With winter weather settling into northern Vermont, Fred's Energy is reminding homeowners to keep pathways clear for fuel delivery drivers and service technicians.</p>
 <p>Customers should remove snow and ice from around fuel tanks and fill pipes, providing a path wide enough for workers to gain safe access. Intake and exhaust vents should also remain clear of snow and ice for safe operation.</p>
 <p>Fred's Energy, established in 1973, provides heating oil, propane, plumbing, heating and air conditioning services, generator services and more, including 24-hour emergency service.</p>
